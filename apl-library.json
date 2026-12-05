@@ -1,0 +1,20 @@
+{
+  "name": "baml_py",
+  "package": "baml-py",
+  "version": "1.0.0",
+  "title": "مكتبة baml_py — مكتبة baml_py للغة APL للغة APL",
+  "description": "مكتبة baml_py للغة APL. كلمات عربية للغة APL تلف حزمة baml_py.",
+  "entry": "baml_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "baml-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "baml_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-baml_py"
+}
