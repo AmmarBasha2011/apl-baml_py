@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة baml_py للغة APL
 
 مكتبة baml_py للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `baml_py`.
